@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2f78ff" />
+    <title>الإعدادات | Smart Student Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <script type="module" crossorigin src="../../assets/settings-BaVCL7uz.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/apiUrl-CxomW-7s.js">
+    <link rel="stylesheet" crossorigin href="../../assets/settings-CPfY-hEn.css">
+  </head>
+  <body>
+    <main class="settings-page">
+      <header class="settings-hero">
+        <a class="back-button" href="/src/pages/home.html" aria-label="رجوع"><i class="fa-solid fa-chevron-right"></i></a>
+        <h1>الإعدادات</h1>
+      </header>
+
+      <div class="settings-content">
+        <section class="profile-card">
+          <div class="profile-picture"><img><button type="button" aria-label="إضافة صورة"><i class="fa-solid fa-plus"></i></button></div>
+          <div class="profile-summary"><h2></h2><p dir="ltr"></p><span>الشعبة: علوم حاسب</span></div>
+        </section>
+
+        <section class="settings-group">
+          <h2>الملف الشخصي</h2>
+          <div class="settings-list profile-details">
+            <div class="detail-row"><span>الاسم الكامل</span><strong class="fullname-text"></strong></div>
+            <div class="detail-row"><span>اسم المستخدم</span><strong class="username-text" dir="ltr"></strong></div>
+            <div class="detail-row"><span>الشعبة</span><strong>علوم حاسب</strong></div>
+          </div>
+        </section>
+
+        <section class="settings-group security-group">
+          <h2>الأمان</h2>
+          <a class="settings-list password-row" href="#change-password"><span>تغيير كلمة المرور</span><b dir="ltr">••••••••</b><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        </section>
+
+        <section class="settings-group preferences-group">
+          <h2>التفضيلات</h2>
+          <div class="settings-list toggles-list">
+            <label class="toggle-row"><span>الإشعارات</span><input type="checkbox" checked /><i class="toggle-switch"></i></label>
+            <label class="toggle-row"><span>الوضع الداكن</span><input type="checkbox" /><i class="toggle-switch"></i></label>
+          </div>
+        </section>
+
+        <button class="logout-button" type="button">تسجيل الخروج</button>
+        <footer class="credits"><p>تصميم وبرمجة</p><strong></strong></footer>
+      </div>
+    </main>
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+       <a class="nav-item" href="/src/pages/home.html"><i class="fa-solid fa-house"></i><span>الرئيسية</span></a>
+      <a class="nav-item" href="#community"><i class="fa-solid fa-user-group"></i><span>المجتمع</span></a>
+      <a class="nav-item" href="#exam"><i class="fa-solid fa-book"></i><spanh>الاسئلة </spanh></span></a>
+      <a class="nav-item active" href="/src/pages/settings.html"><i class="fa-solid fa-gear"></i><span>الإعدادات</span></a>
+     
+    </nav>
+
+    <aside id="down-slider">
+      <div class="close-slider"></div>
+       <div id="bottom-slide">
+        <div class="part-avatar">
+           <img class="profile-image">
+           <input style="display: none;" type="file" id="upload-file">
+           <button class="update-avatar"><i class="fa-solid fa-upload"></i>رفع صورة</button>
+        </div>
+        <div class="part-user">
+          <label>Change fullname</label>
+          <input type="text" class="input-fullname">
+          <label>Change username</label>
+          <input type="text" class="input-username">
+        </div>
+        <button class="save-changes">حفظ التغييرات</button>
+       </div>
+    </aside>
+  </body>
+</html>
