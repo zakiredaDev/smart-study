@@ -1,0 +1,1 @@
+function e(e){let t=Math.floor((Date.now()-new Date(e).getTime())/1e3);if(t<60)return`منذ لحظات`;for(let e of[{value:31536e3,name:`سنة`},{value:2592e3,name:`شهر`},{value:604800,name:`أسبوع`},{value:86400,name:`يوم`},{value:3600,name:`ساعة`},{value:60,name:`دقيقة`}]){let n=Math.floor(t/e.value);if(n>=1)return`منذ ${n} ${e.name}`}}export{e as t};

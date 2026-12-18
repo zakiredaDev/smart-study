@@ -9,9 +9,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-    <script type="module" crossorigin src="../../assets/settings-DURULNKg.js"></script>
-    <link rel="modulepreload" crossorigin href="../../assets/apiUrl-Dzqnxdpt.js">
-    <link rel="stylesheet" crossorigin href="../../assets/settings-CTrOJfK0.css">
+    <script type="module" crossorigin src="../../assets/settings-BKzPyh9g.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/mode-C_FBzC4u.js">
+    <link rel="modulepreload" crossorigin href="../../assets/apiUrl-qMSEwmij.js">
+    <link rel="stylesheet" crossorigin href="../../assets/mode-CpAkB1eO.css">
+    <link rel="stylesheet" crossorigin href="../../assets/settings-B9nKbAQ6.css">
   </head>
   <body>
     <main class="settings-page">
@@ -44,26 +46,69 @@
           <h2>التفضيلات</h2>
           <div class="settings-list toggles-list">
             <label class="toggle-row"><span>الإشعارات</span><input type="checkbox" checked /><i class="toggle-switch"></i></label>
-            <label class="toggle-row"><span>الوضع الداكن</span><input type="checkbox" /><i class="toggle-switch"></i></label>
+            <label class="toggle-row"><span>الوضع الداكن</span><input id="theme-toggle" type="checkbox" /><i class="toggle-switch"></i></label>
           </div>
         </section>
 
        
-        <footer class="credits">
-          <p class="p">تصميم و برمجة</p>
-          <section><img class="logo-image" src="https://i.ibb.co/Pzgy9tsq/file-00000000faa48210817243953c811874.png"><p>زكي رضا ابوالخير</p></section>
-          <section><img class="logo-image" src="https://i.ibb.co/Zz8xwnYB/IMG-20261217-WA0057.jpg"><p>ابراهيم عبد النعيم</p></section>
+        <footer class="credits" aria-labelledby="developers-title">
+          <div class="credits-heading">
+            <span class="credits-heading-icon" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </span>
+            <div class="credits-heading-copy">
+              <h2 id="developers-title">فريق التطوير</h2>
+              <p>Smart Student Hub</p>
+            </div>
+            <span class="credits-heading-mark" aria-hidden="true">
+              <i class="fa-solid fa-users"></i>
+            </span>
+          </div>
+
+          <div class="developers-list">
+            <article class="developer-card">
+              <img
+                src="https://i.ibb.co/Pzgy9tsq/file-00000000faa48210817243953c811874.png"
+                alt="صورة زكي رضا أبو الخير"
+                loading="lazy"
+              />
+              <div class="developer-info">
+                <h3>زكي رضا أبو الخير</h3>
+                <p>فريق Smart Student Hub</p>
+              </div>
+              <span class="developer-mark" aria-hidden="true">
+                <i class="fa-solid fa-laptop-code"></i>
+              </span>
+            </article>
+
+            <article class="developer-card">
+              <img
+                src="https://i.ibb.co/Zz8xwnYB/IMG-20261217-WA0057.jpg"
+                alt="صورة إبراهيم عبد النعيم"
+                loading="lazy"
+              />
+              <div class="developer-info">
+                <h3>إبراهيم عبد النعيم</h3>
+                <p>فريق Smart Student Hub</p>
+              </div>
+              <span class="developer-mark" aria-hidden="true">
+                <i class="fa-solid fa-laptop-code"></i>
+              </span>
+            </article>
+          </div>
         </footer>
 
-         <button class="logout-button" type="button">تسجيل الخروج</button>
+         <button class="logout-button" type="button">
+           <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+           <span>تسجيل الخروج</span>
+         </button>
       </div>
     </main>
-    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
-       <a class="nav-item" href="/src/pages/home.html"><i class="fa-solid fa-house"></i><span>الرئيسية</span></a>
-      <a class="nav-item" href="/src/pages/community.html"><i class="fa-solid fa-user-group"></i><span>المجتمع</span></a>
-      <a class="nav-item" href="#exam"><i class="fa-solid fa-book"></i><spanh>الاسئلة </spanh></span></a>
-      <a class="nav-item active" href="/src/pages/settings.html"><i class="fa-solid fa-gear"></i><span>الإعدادات</span></a>
-     
+   <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <a class="nav-item active" href="/src/pages/settings.html"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>الإعدادات</span></a>
+      <a class="nav-item" href="/src/pages/community.html"><i class="fa-solid fa-user-group" aria-hidden="true"></i><span>المجتمع</span></a>
+      <a class="nav-item" href="/src/pages/questions.html" aria-current="page"><i class="fa-solid fa-book" aria-hidden="true"></i><span>الأسئلة</span></a>
+      <a class="nav-item" href="/src/pages/home.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>الرئيسية</span></a>
     </nav>
 
     <aside id="down-slider">
